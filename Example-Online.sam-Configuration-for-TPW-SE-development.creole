@@ -1,0 +1,43 @@
+**Example Online.sam File Structure**
+
+Your file should look like this to accurately use TPW-SE
+
+
+----
+
+
+{{{
+#
+#	Theme Park World Online Settings
+#
+#	Copyright EA
+#
+#	Modifying this file is NOT recommended unless directed by an Electronic Arts Customer Service Representative
+#
+
+
+OnlineInfo.MailPort				7525
+OnlineInfo.ChatPort				7593
+OnlineInfo.LoginPort			        7598
+OnlineInfo.CityPort				7591
+OnlineInfo.NewsPort				7597
+OnlineInfo.VotePort				7599
+
+
+OnlineInfo.MailServer			"localhost"
+OnlineInfo.ChatServer			"localhost"
+OnlineInfo.LoginServer			"localhost"
+OnlineInfo.CityServer			"localhost"
+OnlineInfo.NewsServer			"localhost"
+OnlineInfo.VoteServer			"localhost"
+
+OnlineInfo.ComplainEmail		"TPWPark_Complaint@ea.com"
+}}}
+----
+**How does this work?**
+
+TPW-SE uses the ports {{{7593, 7598, 7591, 7597}}} for the server components - by default.
+
+*//The AdminUI will allow you to change these if you want to, however, these are generally recommended values.//
+
+{{{localhost}}} is the IPAddress to connect to. This is the only known-working value to be put in these fields.
