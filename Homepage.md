@@ -1,4 +1,4 @@
-# Welcome to the SIM-Theme-Park-Online wiki!
+# Welcome to the TPW-SE wiki!
 Not everything has been fully documented in the Wiki yet, as these changes do take time.
 I hope that you find what is here interesting and informative!
 
