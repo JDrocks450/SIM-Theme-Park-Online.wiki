@@ -19,10 +19,13 @@ Those fields can be found labelled for you in this page.
 Towards the bottom, you will find `System Information`. This information pertains to the information TPW-SE is able to gain about the packet. 
 The default value is as follows:
 
-`Netcode = TPW,BOSS` - This is because Theme Park World's netcode is likely code-named BOSS internally, judging by the allusions to it in packets.
-`TPWUX Version = v0.3` - This is the version number of the Command Center you're using.
-`TPWAPI Version = v0.3C` - This is the version number of the TPW-SE API you're using.
-`TPWAPI Server = Quazar.TPW-SE` - All versions of TPW-SE use a version of Quazar, which is a net code designed by me. This value should never change.
+> `Netcode = TPW,BOSS` - This is because Theme Park World's netcode is likely code-named BOSS internally, judging by the allusions to it in packets.        
+
+> `TPWUX Version = v0.3` - This is the version number of the Command Center you're using.
+
+> `TPWAPI Version = v0.3C` - This is the version number of the TPW-SE API you're using.
+
+> `TPWAPI Server = Quazar.TPW-SE` - All versions of TPW-SE use a version of Quazar, which is a net code designed by me. This value should never change.
 
 ### Body Data
 Is blank.
