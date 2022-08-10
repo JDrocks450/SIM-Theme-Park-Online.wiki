@@ -1,5 +1,5 @@
 # The Server Cluster
-### TPW-SE has a few server-components that you should be familiar with.
+TPW-SE has a few server-components that you should be familiar with.
 
 ### The Login / Authentication Server
 Theme Park World Online ver. 1.0 and 2.0 both have a Login Server. This Login Server has implementation defined in LoginServer.cs -- its goal is to successfully authenticate a login-attempt by a player. Whenever a player wants to enter the TPW-SE Online World, they must enter a username and password.
